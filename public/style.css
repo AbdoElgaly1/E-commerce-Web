@@ -1,0 +1,39 @@
+.bg-nav{
+    background-color: rgb(235, 236, 236);
+}
+.pack_image{
+    background: black;
+    /* background-repeat: no-repeat;
+    background-size: cover;
+    font-size: large; */
+    
+}
+.image{
+    cursor: pointer;
+    transition: 0.5s;
+}
+.image:hover{
+    filter: brightness(70%) ;
+}
+.cerd{
+    transition: 0.7s;
+    cursor: pointer;
+    padding: auto;
+    background: rgba(0, 0, 0, 0);
+    padding: 20px;
+}
+.cerd:hover{
+    background: black;
+    padding: 8px;
+}
+.round{
+    border-radius: 50%;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.ms{
+    margin-left: 220px;
+}
+.bg{
+    background-color: rgba(0, 255, 255, 0.616);
+}
